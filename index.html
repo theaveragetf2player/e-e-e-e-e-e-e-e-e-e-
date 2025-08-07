@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Looping Videos with Unmute Button</title>
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      font-family: sans-serif;
+      padding: 20px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    video {
+      width: 30%;
+      margin: 10px;
+      border: 2px solid white;
+    }
+    .video-container {
+      display: flex;
+      justify-content: space-around;
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    button {
+      background-color: #444;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background-color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>3 Looping Videos</h1>
+  <button onclick="unmuteAll()">🔊 Unmute All Videos</button>
+
+  <div class="video-container">
+    <video autoplay loop muted>
+      <source src="https://ws-cdn-video.rule34.xxx//images/1297/5bea5e9ee5529ddace07a685a0168765.mp4?9950857" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <video autoplay loop muted>
+      <source src="https://ws-cdn-video.rule34.xxx//images/2468/4c66fc75e50bfddc28d18354e74bf54b.mp4?14121898" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <video autoplay loop muted>
+      <source src="https://webm.rule34.xxx//images/1714/9f43f248245464dcdaf89fd4d14f3d4a.mp4?14173923" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <script>
+    function unmuteAll() {
+      const videos = document.querySelectorAll('video');
+      videos.forEach(video => {
+        video.muted = false;
+        video.volume = 1.0;
+      });
+    }
+  </script>
+</body>
+</html>
